@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Amiri', 'Fraunces', Georgia, serif;
+    --font-sans: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace;
+    --font-arabic: 'Amiri', 'Traditional Arabic', serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FAF3E4;
+    color: #23190E;
+  }
+
+  html[lang="en"] {
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    letter-spacing: 0.005em;
+    line-height: 1.7;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  line-height: 1.95;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.bg-desert-sunlight {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(212, 154, 62, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 82% 20%, rgba(15, 92, 110, 0.07) 0%, transparent 42%),
+    linear-gradient(180deg, #FAF3E4 0%, #F4E6CB 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

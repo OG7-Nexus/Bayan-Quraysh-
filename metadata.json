@@ -1,0 +1,6 @@
+{
+  "name": "Bayan Quraysh",
+  "description": "Interactive studio for learning Classical Quraysh Fusha and 7th-century Arabian Peninsula Arabic through morphological root looms, script layering, acoustic phonetics, and poetic meter.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
